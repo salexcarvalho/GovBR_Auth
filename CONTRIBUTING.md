@@ -20,7 +20,7 @@ composer test
 
 - Siga o [PSR-12](https://www.php-fig.org/psr/psr-12/) para estilo de código
 - Escreva testes para toda funcionalidade nova ou corrigida
-- Mantenha retrocompatibilidade com PHP 7.4+
+- Mantenha compatibilidade com PHP 8.2+ (Laravel 12/13)
 
 ## Processo de contribuição
 
