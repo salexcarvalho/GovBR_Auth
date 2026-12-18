@@ -3,7 +3,7 @@
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/salexcarvalho/govbr-auth.svg?style=flat-square)](https://packagist.org/packages/salexcarvalho/govbr-auth)
 [![Total Downloads](https://img.shields.io/packagist/dt/salexcarvalho/govbr-auth.svg?style=flat-square)](https://packagist.org/packages/salexcarvalho/govbr-auth)
 [![PHP Version](https://img.shields.io/packagist/php-v/salexcarvalho/govbr-auth.svg?style=flat-square)](https://packagist.org/packages/salexcarvalho/govbr-auth)
-[![Laravel](https://img.shields.io/badge/Laravel-8.x--12.x-FF2D20?style=flat-square&logo=laravel)](https://laravel.com)
+[![Laravel](https://img.shields.io/badge/Laravel-12.x--13.x-FF2D20?style=flat-square&logo=laravel)](https://laravel.com)
 [![Tests](https://img.shields.io/github/actions/workflow/status/salexcarvalho/GovBR_Auth/tests.yml?label=tests&style=flat-square)](https://github.com/salexcarvalho/GovBR_Auth/actions)
 [![License: MIT](https://img.shields.io/packagist/l/salexcarvalho/govbr-auth.svg?style=flat-square)](LICENSE)
 
@@ -32,11 +32,11 @@ Pacote Laravel para autenticação com o **[Gov.br](https://www.gov.br/pt-br/ser
 
 | Dependência | Versão mínima |
 |-------------|--------------|
-| PHP | 7.4 |
-| Laravel | 8.x, 9.x, 10.x, 11.x ou 12.x |
+| PHP | 8.2 |
+| Laravel | 12.x ou 13.x (13.x exige PHP 8.3+) |
 | Extensão OpenSSL | qualquer |
 | GuzzleHTTP | ^7.0 |
-| firebase/php-jwt | ^6.0 |
+| firebase/php-jwt | ^7.0 |
 
 ---
 
