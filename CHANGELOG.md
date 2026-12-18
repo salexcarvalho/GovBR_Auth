@@ -10,6 +10,7 @@ e este projeto adere ao [Versionamento Semântico](https://semver.org/lang/pt-BR
 ## [Unreleased]
 
 ### Adicionado
+- Arquivo `LICENSE` (MIT), coerente com o `composer.json`
 - Suporte ao Laravel 12.x
 - Testes automatizados com Pest
 - GitHub Actions CI com matriz PHP 8.1–8.3 × Laravel 10–12

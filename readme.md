@@ -1,10 +1,11 @@
 # GovBR Auth
 
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/salexcarvalho/govbr-auth.svg?style=flat-square)](https://packagist.org/packages/salexcarvalho/govbr-auth)
+[![Total Downloads](https://img.shields.io/packagist/dt/salexcarvalho/govbr-auth.svg?style=flat-square)](https://packagist.org/packages/salexcarvalho/govbr-auth)
 [![PHP Version](https://img.shields.io/packagist/php-v/salexcarvalho/govbr-auth.svg?style=flat-square)](https://packagist.org/packages/salexcarvalho/govbr-auth)
 [![Laravel](https://img.shields.io/badge/Laravel-8.x--12.x-FF2D20?style=flat-square&logo=laravel)](https://laravel.com)
 [![Tests](https://img.shields.io/github/actions/workflow/status/salexcarvalho/GovBR_Auth/tests.yml?label=tests&style=flat-square)](https://github.com/salexcarvalho/GovBR_Auth/actions)
-[![License](https://img.shields.io/github/license/salexcarvalho/GovBR_Auth?style=flat-square)](LICENSE)
+[![License: MIT](https://img.shields.io/packagist/l/salexcarvalho/govbr-auth.svg?style=flat-square)](LICENSE)
 
 Pacote Laravel para autenticação com o **[Gov.br](https://www.gov.br/pt-br/servicos/entrar-no-gov.br)** via protocolo **OpenID Connect (OIDC)**. Integre o login unificado do governo federal brasileiro em qualquer aplicação Laravel em minutos.
 
@@ -40,6 +41,8 @@ Pacote Laravel para autenticação com o **[Gov.br](https://www.gov.br/pt-br/ser
 ---
 
 ## 🚀 Instalação
+
+O pacote está publicado no [Packagist](https://packagist.org/packages/salexcarvalho/govbr-auth). Instale com o Composer:
 
 ```bash
 composer require salexcarvalho/govbr-auth
